@@ -1,0 +1,100 @@
+STUDENT NUMBER: [2505296]
+STUDENT NAME:   [Shaykhaldin Yahya]
+MODULE CODE:    COM4402
+MODULE TITLE:   Programming
+ASSIGNMENT:     Quiz Program Pseudocode (15% of module grade)
+================================================================================
+
+*** IMPORTANT SUBMISSION INSTRUCTIONS ***
+
+SAVE THIS FILE AS: YOUR_STUDENTNUMBER_COM4402_Pseudocode.txt
+Example: 2533125_COM4402_Pseudocode.txt
+
+Submit ONLY to the PSEUDOCODE Moodle submission link (NOT flowchart link).
+
+Requirements Checklist - Tick when complete:
+[x] Describes ALL 8 required components from assignment brief
+[x] Uses proper indentation for program structure
+[x] Written in plain English (no programming language syntax)
+[x] Data structures explicitly named (LIST, TUPLE, etc.)
+[x] File saved as .txt format (not Word/PDF)
+[x] Correct filename format used
+
+*** PROGRAM FLOW DESCRIPTION ***
+
+1. INITIALISATION
+   - Create lists to store quiz questions, multiple choice options, and correct answers
+   - Set score variable to zero
+   - Set question counter to start position
+
+2. MAIN PROGRAM LOOP
+   - Continue until all questions have been presented
+
+3. QUESTION PRESENTATION
+   - Display current question to user
+   - Show all four multiple choice options (A, B, C, D)
+
+4. USER INPUT
+   - Accept student's answer choice from keyboard
+
+5. ANSWER VALIDATION
+   - Compare user's selection against stored correct answer
+   - Decision: is answer correct or incorrect?
+
+6. SCORING PROCESS
+   - If correct: increment score by 1
+   - Display feedback message (correct/incorrect)
+
+7. ITERATION
+   - Move to next question in sequence
+   - Return to step 3 until loop completes
+
+8. PROGRAM TERMINATION
+   - Display final score out of total questions
+   - Calculate and show percentage score
+   - End program
+
+*** PSEUDOCODE STARTS BELOW THIS LINE ***
+
+BEGIN
+
+    Create a LIST to store quiz questions
+    Create a LIST to store multiple choice options
+    Create a LIST to store correct answers
+
+    Set score to zero
+    Set question counter to zero
+    Set total questions to the number of questions in the LIST
+
+    WHILE question counter is less than total questions
+
+        Display the current question
+        Display options A, B, C and D
+
+        Ask the user to enter their answer
+        Read the user's answer
+
+        WHILE the answer is not A, B, C or D
+            Display "Invalid answer. Try again"
+            Ask the user to enter their answer again
+            Read the user's answer
+        END WHILE
+
+        IF the answer matches the stored correct answer
+            Increase score by one
+            Display "Correct"
+        ELSE
+            Display "Incorrect"
+        END IF
+
+        Increase question counter by one
+
+    END WHILE
+
+    Calculate percentage by dividing score by total questions
+    and multiplying by 100
+
+    Display final score out of total questions
+    Display percentage score
+
+END
